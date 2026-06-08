@@ -203,7 +203,7 @@
         ```
         
     - CommonResponse
-       ```
+       ```java
        @Getter
        @JsonInclude(JsonInclude.Include.NON_NULL)
        public class ApiResponse<T> {
