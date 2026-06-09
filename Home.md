@@ -37,4 +37,5 @@ PaymentSystemProject는 커머스 환경에서의 주문, 결제, 포인트, 환
 
 ✅ 트러블슈팅
 
-- 
+- [AWS에서 무중단 배포를 고민하며 ASG Instance Refresh를 선택한 이유](https://github.com/kolyn092/PaymentSystemProject/wiki/6%E2%80%901.-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-AWS%EC%97%90%EC%84%9C-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC%EB%A5%BC-%EA%B3%A0%EB%AF%BC%ED%95%98%EB%A9%B0-ASG-Instance-Refresh%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+- [동시성 제어](https://github.com/kolyn092/PaymentSystemProject/wiki/6%E2%80%902.-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4)
