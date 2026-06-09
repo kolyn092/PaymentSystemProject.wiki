@@ -6,7 +6,17 @@ PaymentSystemProject는 커머스 환경에서의 주문, 결제, 포인트, 환
 
 ✅ 사용 기술 및 개발 환경
 
-Java, Spring Boot, IntelliJ, Gradle, Spring Data JPA, MySQL, H2, Spring Security, JWT, PortOne, Docker, AWS EC2, AWS RDS, AWS ACM, AWS ALB, GitHub Actions
+- Java, Spring Boot
+
+- IntelliJ
+
+- Spring Data JPA, MySQL, H2
+
+- Spring Security, JWT
+
+- PortOne
+
+- Docker, AWS EC2, AWS RDS, AWS ACM, AWS ALB, GitHub Actions
 
 ---
 
